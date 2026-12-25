@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+streamlit_app/uploads/*
+streamlit_app/outputs/*
+!streamlit_app/uploads/.gitkeep
+!streamlit_app/outputs/.gitkeep
+streamlit_app/outputs/
